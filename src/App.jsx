@@ -4,7 +4,7 @@ import About from "./screens/About.jsx"
 import Contact from "./screens/Contact.jsx"
 import Home from "./screens/Home.jsx"
 import Register from "./screens/Register.jsx"
-import Gallery from "./screens/Contact.jsx"
+import Gallery from "./screens/Gallery.jsx"
 const App = () => {
   return (
     <>
